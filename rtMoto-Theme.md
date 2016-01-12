@@ -1,7 +1,3 @@
----
-rtMoto Theme
----
-
 rtMoto is a free WordPress theme built as an alternative for Blogger.com's Mr. Moto theme.
 
 ## Screenshot
