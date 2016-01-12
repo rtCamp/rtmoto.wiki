@@ -2,7 +2,7 @@ rtMoto is a free WordPress theme built as an alternative for Blogger.com's Mr. M
 
 ## Screenshot
 
-[![](https://rtcamp.com/wp-content/uploads/2011/01/rtmoto.png)](http://wordpress.org/extend/themes/rtmoto)
+[![rtmoto](https://cloud.githubusercontent.com/assets/2032152/12258590/c73fcb34-b935-11e5-8fa1-d7937f19236f.png)](https://wordpress.org/themes/rtmoto/)
 
 
 ## Features
@@ -28,8 +28,8 @@ In that case, you can [try increasing PHP-memory by following steps here](http:/
 
 ## Credits
 
-This theme is mainly developed by Manish Songarikar & Pradeep Sonawane from rtCamp.
+This theme is mainly developed by [Manish Songarikar](https://github.com/manishsongirkar) & [Pradeep Sonawane](https://github.com/pradeepsonawane) from rtCamp.
 
 We also thank [Philip Hofer](http://frumph.net/) for spending hours to make our theme compliant with WordPress.org standards. :-)
 
-**Link:** [Download rtMoto from WordPress.org](http://wordpress.org/extend/themes/rtmoto)
+**Link:** [Download rtMoto from WordPress.org](https://wordpress.org/themes/rtmoto/)
